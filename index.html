@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Live Trading Room</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Apex Trading — Live Session</div>
+      <div class="market-ticker" id="marketTicker">SPX 0.00 • BTC 0.00 • ETH 0.00</div>
+    </header>
+
+    <main class="grid">
+      <!-- Panel template -->
+      <div class="panel" data-id="1">
+        <div class="video-wrap">
+          <video class="cam" muted loop playsinline src="assets/sample1.mp4" autoplay></video>
+          <!-- fallback -->
+          <!-- <img src="assets/person1.jpg" /> -->
+        </div>
+        <div class="overlay">
+          <div class="name">Trader • USA — Toffather</div>
+          <canvas class="mini-chart" id="chart-1" width="220" height="120"></canvas>
+          <div class="small-info">
+            <span class="pos">LONG BTC</span>
+            <span class="pnl">+0.8%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-id="2">
+        <div class="video-wrap">
+          <video class="cam" muted loop playsinline src="assets/sample2.mp4" autoplay></video>
+        </div>
+        <div class="overlay">
+          <div class="name">Trader • Germany — Joseph</div>
+          <canvas class="mini-chart" id="chart-2" width="220" height="120"></canvas>
+          <div class="small-info">
+            <span class="pos">SHORT ETH</span>
+            <span class="pnl">-0.3%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-id="3">
+        <div class="video-wrap">
+          <video class="cam" muted loop playsinline src="assets/sample3.mp4" autoplay></video>
+        </div>
+        <div class="overlay">
+          <div class="name">Trader • ENGLAND — Ariz Akask K</div>
+          <canvas class="mini-chart" id="chart-3" width="220" height="120"></canvas>
+          <div class="small-info">
+            <span class="pos">SCALP</span>
+            <span class="pnl">+2.1%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-id="4">
+        <div class="video-wrap">
+          <video class="cam" muted loop playsinline src="assets/sample4.mp4" autoplay></video>
+        </div>
+        <div class="overlay">
+          <div class="name">Trader • Port Harcourt — Hassan</div>
+          <canvas class="mini-chart" id="chart-4" width="220" height="120"></canvas>
+          <div class="small-info">
+            <span class="pos">HEDGED</span>
+            <span class="pnl">+0.6%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel panel-host" data-id="5">
+        <div class="video-wrap">
+          <video class="cam" muted loop playsinline src="assets/sample5.mp4" autoplay></video>
+        </div>
+        <div class="overlay">
+          <div class="name">Host • Remote — Madam Cash</div>
+          <canvas class="mini-chart" id="chart-5" width="220" height="120"></canvas>
+          <div class="small-info">
+            <span class="pos">MONITOR</span>
+            <span class="pnl">+0.0%</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="right-col">
+      <div class="trade-log">
+        <h4>Live Trades</h4>
+        <ul id="tradeList"></ul>
+      </div>
+
+     <div class="chat">
+        <h4>Room Chat</h4>
+        <div id="chatList" class="chat-list"></div>
+        <div class="chat-input">
+          <input id="fakeChatInput" placeholder="Message..." />
+          <button id="sendChat">Send</button>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="footer">
+      <div></div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
